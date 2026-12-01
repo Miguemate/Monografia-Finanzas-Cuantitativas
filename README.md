@@ -43,3 +43,25 @@ Cuadernos propios, deterministas, en español. Los gráficos son reproducibles c
 | 1.12 — Márgenes industriales | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/12_margenes_industriales.ipynb) |
 
 Referencia: F. A. L. Aiube, *Modelos Quantitativos em Finanças: com enfoque em commodities*, Bookman, 2013, capítulo 9 y secciones pertinentes. No se distribuye el libro original.
+
+
+## Capítulo 2 — Fundamentos probabilísticos
+
+Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
+
+| Laboratorio | Google Colab |
+|---|---|
+| 2.1 — Espacios de probabilidad y eventos | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/01_eventos.ipynb) |
+| 2.2 — Distribuciones de probabilidad | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/02_distribuciones.ipynb) |
+| 2.3 — Variables multidimensionales y Cholesky | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/03_multidimensional.ipynb) |
+| 2.4 — Inferencia y verosimilitud | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/04_inferencia.ipynb) |
+| 2.5 — Propagación de incertidumbres | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/05_incertidumbre.ipynb) |
+| 2.6 — Esperanza condicional y regresión | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/06_condicional.ipynb) |
+| 2.7 — Procesos y series temporales | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/07_series.ipynb) |
+| 2.8 — Cadenas de Markov | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/08_markov.ipynb) |
+| 2.9 — Martingalas y cambio de medida discreto | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/09_martingalas.ipynb) |
+| 2.10 — Tiempos de parada | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/10_parada.ipynb) |
+| 2.11 — VaR y Expected Shortfall | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/11_var_es.ipynb) |
+| 2.12 — Optimización de portafolios | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/12_portafolios.ipynb) |
+
+[Lab 14 de He Wang — versión en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_14_portafolios_ES.ipynb) (CC BY-NC 4.0).
