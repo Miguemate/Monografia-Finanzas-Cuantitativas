@@ -124,3 +124,23 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 - [5.12 Commodities y márgenes industriales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/12_commodities.ipynb)
 
 [Lab 9 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_09_ES.ipynb) · [Lab 10 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_10_ES.ipynb) — CC BY-NC 4.0. Las secciones de modelos y valoración son lectura posterior.
+
+
+## Capítulo 6 — Ecuaciones diferenciales estocásticas
+
+- [6.1 De las EDO a las EDE](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/01_edo_ede.ipynb)
+- [6.2 EDE lineales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/02_lineales.ipynb)
+- [6.3 Existencia y unicidad](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/03_picard.ipynb)
+- [6.4 Movimiento browniano geométrico](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/04_gbm.ipynb)
+- [6.5 Ornstein–Uhlenbeck](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/05_ou.ipynb)
+- [6.6 Reversión geométrica de commodities](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/06_reversion_geometrica.ipynb)
+- [6.7 Vasicek, CIR y Hull–White](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/07_tasas.ipynb)
+- [6.8 Modelos multifactoriales de petróleo](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/08_petroleo_multifactor.ipynb)
+- [6.9 Euler–Maruyama y Milstein](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/09_metodos.ipynb)
+- [6.10 Markov y generadores](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/10_generadores.ipynb)
+- [6.11 Kolmogórov y Fokker–Planck](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/11_kolmogorov.ipynb)
+- [6.12 Girsanov aplicado a EDE](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/12_girsanov.ipynb)
+- [6.13 Feynman–Kac](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/13_feynman_kac.ipynb)
+- [6.14 Concesiones petroleras y BSDE lineales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/14_concesiones_bsde.ipynb)
+
+[Lab 12 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_12_ES.ipynb) · [Lab 3 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_ES.ipynb) · [Lab 9 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_09_ES.ipynb) · [Lab 10 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_10_ES.ipynb) — CC BY-NC 4.0. Modelos de valoración: lectura posterior.
