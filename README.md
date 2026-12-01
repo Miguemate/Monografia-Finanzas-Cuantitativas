@@ -144,3 +144,25 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 - [6.14 Concesiones petroleras y BSDE lineales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_06/14_concesiones_bsde.ipynb)
 
 [Lab 12 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_12_ES.ipynb) · [Lab 3 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_ES.ipynb) · [Lab 9 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_09_ES.ipynb) · [Lab 10 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_10_ES.ipynb) — CC BY-NC 4.0. Modelos de valoración: lectura posterior.
+
+
+## Capítulo 7 — Modelización y estimación
+
+- [7.1 datos](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/01_datos.ipynb)
+- [7.2 rendimientos](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/02_rendimientos.ipynb)
+- [7.3 diagnosticos](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/03_diagnosticos.ipynb)
+- [7.4 bachelier](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/04_bachelier.ipynb)
+- [7.5 gbm](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/05_gbm.ipynb)
+- [7.6 verosimilitud](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/06_verosimilitud.ipynb)
+- [7.7 incertidumbre](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/07_incertidumbre.ipynb)
+- [7.8 frecuencia](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/08_frecuencia.ipynb)
+- [7.9 ou](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/09_ou.ipynb)
+- [7.10 volatilidad](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/10_volatilidad.ipynb)
+- [7.11 energia](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/11_energia.ipynb)
+- [7.12 agricolas metales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/12_agricolas_metales.ipynb)
+- [7.13 kalman](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/13_kalman.ipynb)
+- [7.14 validacion](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_07/14_validacion.ipynb)
+
+[Lab 15 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_15_ES.ipynb) · [Lab 16 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_16_ES.ipynb) · [Lab 1 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_01_fundamentos_ES.ipynb) · [Lab 3 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_ES.ipynb) · [Lab 12 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_12_ES.ipynb) · [Lab 14 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_14_portafolios_ES.ipynb) — CC BY-NC 4.0. Datos de Wang sintéticos; teoría de GARCH y valoración son lecturas posteriores.
+
+[Datos históricos y procedencia](https://github.com/Miguemate/Monografia-Finanzas-Cuantitativas/tree/main/laboratorios/capitulo_07/datos).
