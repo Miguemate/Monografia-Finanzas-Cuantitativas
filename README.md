@@ -29,3 +29,17 @@ Material complementario, separado de los cuadernos propios. Uso educativo no com
 | Lab 1 — Precios, rendimientos, capitalización y ausencia de arbitraje | [Abrir en Colab (ES)](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_01_fundamentos_ES.ipynb) | [Abrir en Colab (EN)](https://colab.research.google.com/github/wanghemath/Book-MathFinance/blob/main/labs/lab-01-foundations-returns-no-arbitrage.ipynb) |
 
 La traducción íntegra del Lab 1 incluye contenidos de los capítulos 2, 3 y 6 de la monografía; consultar la guía de lectura inicial.
+
+
+## Capítulo 1 — Aplicaciones a commodities (Aiube, 2013)
+
+Cuadernos propios, deterministas, en español. Los gráficos son reproducibles con datos sintéticos.
+
+| Laboratorio | Google Colab |
+|---|---|
+| 1.9 — Commodities y costo de acarreo | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/09_commodities_acarreo.ipynb) |
+| 1.10 — Cobertura de commodities y base | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/10_cobertura_commodities.ipynb) |
+| 1.11 — Caps, floors, collars y swaps | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/11_caps_floors_collars_swaps.ipynb) |
+| 1.12 — Márgenes industriales | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/12_margenes_industriales.ipynb) |
+
+Referencia: F. A. L. Aiube, *Modelos Quantitativos em Finanças: com enfoque em commodities*, Bookman, 2013, capítulo 9 y secciones pertinentes. No se distribuye el libro original.
