@@ -19,3 +19,13 @@ Cuadernos autónomos en español. Abrir en Colab y ejecutar las celdas en orden;
 | 1.8 — Bonos y renta fija | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/08_bonos_renta_fija.ipynb) |
 
 Referencia temática complementaria: [He Wang, Mathematical Finance](https://wanghemath.github.io/Book-MathFinance/). Los cuadernos son implementaciones independientes, no traducciones de sus archivos originales.
+
+## Traducciones al español de los laboratorios de He Wang
+
+Material complementario, separado de los cuadernos propios. Uso educativo no comercial bajo [CC BY-NC 4.0](wang_traducciones/LICENSE.md). Véanse los [créditos y modificaciones](wang_traducciones/CREDITOS.md).
+
+| Laboratorio | Traducción | Original |
+|---|---|---|
+| Lab 1 — Precios, rendimientos, capitalización y ausencia de arbitraje | [Abrir en Colab (ES)](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_01_fundamentos_ES.ipynb) | [Abrir en Colab (EN)](https://colab.research.google.com/github/wanghemath/Book-MathFinance/blob/main/labs/lab-01-foundations-returns-no-arbitrage.ipynb) |
+
+La traducción íntegra del Lab 1 incluye contenidos de los capítulos 2, 3 y 6 de la monografía; consultar la guía de lectura inicial.
