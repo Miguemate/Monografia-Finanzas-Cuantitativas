@@ -1,0 +1,3 @@
+# Datos históricos
+
+Fuente: FMI, instantánea archivada [datasets/commodity-prices](https://github.com/datasets/commodity-prices/blob/main/data/commodity-prices.csv), blob dfc9d9cc725c77ca9aaadecb94d663db05e6da72; licencia ODC-PDDL-1.0 según datapackage.json. Selección por nombre de columna, fecha mensual y redondeo a cuatro decimales. 2005–2016: 144 filas; 2010–2016: 84 filas, muestra usada en el capítulo. WTI y Brent USD/barril; Henry Hub USD/MMBtu; cobre, maíz, soja y trigo USD/t métrica. Soja es referencia del primer futuro Chicago. No son cotizaciones actuales ni retornos negociables. Sin imputaciones. Commit fijo del extracto: 169cf1512c3716d9d97aad75d9e4145e87bddc01.
