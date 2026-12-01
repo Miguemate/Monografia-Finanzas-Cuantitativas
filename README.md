@@ -65,3 +65,8 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 | 2.12 — Optimización de portafolios | [Abrir](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/12_portafolios.ipynb) |
 
 [Lab 14 de He Wang — versión en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_14_portafolios_ES.ipynb) (CC BY-NC 4.0).
+
+
+### Ampliación del capítulo 2: Radon–Nikodym
+
+[2.13 — Derivada de Radon–Nikodym en Colab](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/13_radon_nikodym.ipynb) — Cuaderno propio en español, con ocho figuras reproducibles y ejemplos basados en RiskHub.
