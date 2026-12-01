@@ -106,3 +106,21 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 - [4.12 Fuentes de incertidumbre petrolera](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/12_petroleo.ipynb)
 
 [Lab 3 de Wang: selección browniana en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_browniano_ES.ipynb) · [Traducción completa para lectura posterior](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_ES.ipynb) (CC BY-NC 4.0).
+
+
+## Capítulo 5 — Cálculo de Itô y Girsanov
+
+- [5.1 Integrales clásicas y estocásticas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/01_integrales.ipynb)
+- [5.2 Construcción e isometría](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/02_isometria.ipynb)
+- [5.3 Martingalas locales y localización](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/03_localizacion.ipynb)
+- [5.4 Integrales gaussianas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/04_wiener.ipynb)
+- [5.5 Fórmula de Itô](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/05_ito.ipynb)
+- [5.6 Gradiente, Hessiano y covariación](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/06_multidimensional.ipynb)
+- [5.7 Lévy, representación y cambio de tiempo](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/07_representacion.ipynb)
+- [5.8 Tiempo local y Tanaka](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/08_tanaka.ipynb)
+- [5.9 Exponenciales estocásticas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/09_exponenciales.ipynb)
+- [5.10 Girsanov y reponderación](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/10_girsanov.ipynb)
+- [5.11 Tipo de cambio y activos](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/11_divisas.ipynb)
+- [5.12 Commodities y márgenes industriales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_05/12_commodities.ipynb)
+
+[Lab 9 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_09_ES.ipynb) · [Lab 10 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_10_ES.ipynb) — CC BY-NC 4.0. Las secciones de modelos y valoración son lectura posterior.
