@@ -88,3 +88,21 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 - [3.12 Derivados sobre futuros y márgenes](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/12_commodities.ipynb)
 
 [Lab 2 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_02_binomial_ES.ipynb) — CC BY-NC 4.0.
+
+
+## Capítulo 4 — Movimiento browniano
+
+- [4.1 Del paseo aleatorio al browniano](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/01_paseo.ipynb)
+- [4.2 Definición y propiedades brownianas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/02_propiedades.ipynb)
+- [4.3 Procesos gaussianos y condicionamiento](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/03_gaussianos.ipynb)
+- [4.4 Construcción diádica y Haar](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/04_haar.ipynb)
+- [4.5 Regularidad y variaciones](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/05_variaciones.ipynb)
+- [4.6 Martingalas brownianas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/06_martingalas.ipynb)
+- [4.7 Markov y autosimilitud](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/07_markov.ipynb)
+- [4.8 Reflexión y primeras llegadas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/08_reflexion.ipynb)
+- [4.9 Puente browniano y barreras](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/09_puente.ipynb)
+- [4.10 Browniano aritmético y volatilidad](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/10_aritmetico.ipynb)
+- [4.11 Brownianos multidimensionales](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/11_correlacion.ipynb)
+- [4.12 Fuentes de incertidumbre petrolera](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_04/12_petroleo.ipynb)
+
+[Lab 3 de Wang: selección browniana en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_browniano_ES.ipynb) · [Traducción completa para lectura posterior](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_03_ES.ipynb) (CC BY-NC 4.0).
