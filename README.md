@@ -4,7 +4,7 @@ Fundamentos de Finanzas Cuantitativas: procesos estocásticos y valoración de d
 
 ## Capítulo 1 — Fundamentos financieros
 
-Cuadernos autónomos en español. Abrir en Colab y ejecutar las celdas en orden; los ejemplos son educativos y deterministas.
+Cuadernos. Abrir en Colab y ejecutar las celdas en orden.
 
 | Laboratorio | Google Colab |
 |---|---|
@@ -18,7 +18,7 @@ Cuadernos autónomos en español. Abrir en Colab y ejecutar las celdas en orden;
 | 1.7 — Paridad y digitales | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/07_paridad_digitales.ipynb) |
 | 1.8 — Bonos y renta fija | [Abrir cuaderno](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_01/08_bonos_renta_fija.ipynb) |
 
-Referencia temática complementaria: [He Wang, Mathematical Finance](https://wanghemath.github.io/Book-MathFinance/). Los cuadernos son implementaciones independientes, no traducciones de sus archivos originales.
+Referencia temática complementaria: [He Wang, Mathematical Finance](https://wanghemath.github.io/Book-MathFinance/). 
 
 ## Traducciones al español de los laboratorios de He Wang
 
