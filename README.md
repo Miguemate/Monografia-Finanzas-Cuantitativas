@@ -70,3 +70,21 @@ Cuadernos propios en español. Datos sintéticos y experimentos reproducibles.
 ### Ampliación del capítulo 2: Radon–Nikodym
 
 [2.13 — Derivada de Radon–Nikodym en Colab](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_02/13_radon_nikodym.ipynb) — Cuaderno propio en español, con ocho figuras reproducibles y ejemplos basados en RiskHub.
+
+
+## Capítulo 3 — Teoremas fundamentales en mercados discretos
+
+- [3.1 Estrategias y autofinanciación](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/01_autofinanciacion.ipynb)
+- [3.2 Detección de arbitraje](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/02_arbitraje.ipynb)
+- [3.3 Medida neutral y densidades de RiskHub](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/03_medida_neutral.ipynb)
+- [3.4 Geometría del primer teorema](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/04_convexidad.ipynb)
+- [3.5 Precios de estado y núcleo de valoración](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/05_precios_estado.ipynb)
+- [3.6 Replicación: ejemplo de Aiube](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/06_replicacion.ipynb)
+- [3.7 Mercados incompletos y extensión](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/07_completitud.ipynb)
+- [3.8 Cotas de valoración y dualidad](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/08_cotas.ipynb)
+- [3.9 Árboles y cobertura dinámica](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/09_arboles.ipynb)
+- [3.10 Opciones americanas y bermudianas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/10_snell.ipynb)
+- [3.11 Opciones exóticas](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/11_exoticas.ipynb)
+- [3.12 Derivados sobre futuros y márgenes](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/laboratorios/capitulo_03/12_commodities.ipynb)
+
+[Lab 2 de Wang en español](https://colab.research.google.com/github/Miguemate/Monografia-Finanzas-Cuantitativas/blob/main/wang_traducciones/lab_02_binomial_ES.ipynb) — CC BY-NC 4.0.
